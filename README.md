@@ -4,14 +4,12 @@ Aplicación Android desarrollada en **Kotlin** que usa **una sola Activity** con
 
 <!-- Agregar las capturas en la carpeta capturas/ con estos nombres -->
 <p align="center">
-  <img src="capturas/menu.png" width="200" alt="Menú lateral">
-  <img src="capturas/clientes.png" width="200" alt="Clientes">
-  <img src="capturas/detalle.png" width="200" alt="Detalle del cliente">
+  <img src="Screenshot_20261214_235004.png" width="200" alt="Menú lateral">
+  
 </p>
 <p align="center">
-  <img src="capturas/revistas.png" width="200" alt="Revistas UTEQ">
-  <img src="capturas/ediciones.png" width="200" alt="Ediciones">
-  <img src="capturas/articulos.png" width="200" alt="Artículos científicos">
+  <img src="Screenshot_20261214_235023.png" width="200" alt="Revistas UTEQ">
+  
 </p>
 
 ## Pantallas
