@@ -29,7 +29,7 @@
         android:layout_gravity="bottom"
         android:layout_marginBottom="50dp"
         android:layout_marginLeft="10dp"
-        android:src="@drawable/me"
+        android:src="@drawable/foto_diego"
         app:civ_border_color="#FF000000"
         app:civ_border_width="2dp" />
 </FrameLayout>
