@@ -4,7 +4,7 @@ Aplicación Android desarrollada en **Kotlin** que usa **una sola Activity** con
 
 <!-- Agregar las capturas en la carpeta capturas/ con estos nombres -->
 <p align="center">
-  <img src="Screenshot_20261214_235004.png" width="200" alt="Menú lateral">
+  <img src="Screenshot_20261215_084557.png" width="200" alt="Menú lateral">
   <img src="Screenshot_20261214_235023.png" width="200" alt="Revistas UTEQ">
   
 </p>
