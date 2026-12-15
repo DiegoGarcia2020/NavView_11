@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment android:id="@+id/homeFragment"
+        android:name="com.example.navview_11.HomeFragment"
+        android:label="Inicio" />
+    <fragment android:id="@+id/clientesFragment"
+        android:name="com.example.navview_11.ClientesFragment"
+        android:label="Clientes">
+        <action android:id="@+id/action_clientes_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+    <fragment android:id="@+id/productosFragment"
+        android:name="com.example.navview_11.ProductosFragment"
+        android:label="Productos" />
+    <fragment android:id="@+id/noticiasFragment"
+        android:name="com.example.navview_11.NoticiasFragment"
+        android:label="Noticias UTEQ" />
+    <fragment android:id="@+id/revistasFragment"
+        android:name="com.example.navview_11.RevistasFragment"
+        android:label="Revistas UTEQ">
+        <action android:id="@+id/action_revistas_to_issues"
+            app:destination="@id/issuesFragment" />
+    </fragment>
+    <fragment android:id="@+id/issuesFragment"
+        android:name="com.example.navview_11.IssuesFragment"
+        android:label="Ediciones">
+        <action android:id="@+id/action_issues_to_pubs"
+            app:destination="@id/pubsFragment" />
+    </fragment>
+    <fragment android:id="@+id/pubsFragment"
+        android:name="com.example.navview_11.PubsFragment"
+        android:label="Artículos científicos" />
+    <fragment android:id="@+id/videosFragment"
+        android:name="com.example.navview_11.VideosFragment"
+        android:label="Videos UTEQ" />
+    <fragment android:id="@+id/tiktokFragment"
+        android:name="com.example.navview_11.TikTokFragment"
+        android:label="TikTok UTEQ" />
+    <fragment android:id="@+id/detalleFragment"
+        android:name="com.example.navview_11.DetalleFragment"
+        android:label="Detalle del cliente" />
+</navigation>
